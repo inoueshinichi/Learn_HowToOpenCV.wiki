@@ -122,7 +122,7 @@
 | OPENCV_ENABLE_MEMALIGN                   | ON |
 | OPENCV_ENABLE_MEMORY_SANITIZER           | OFF |
 | OPENCV_ENABLE_NONFREE                    | OFF |
-| OPENCV_EXTRA_MODULES_PATH                | user/path/to/opencv_contrib-path |
+| OPENCV_EXTRA_MODULES_PATH                | user/path/to/opencv_contrib-path/module |
 | OPENCV_FORCE_3RDPARTY_BUILD              | OFF |
 | OPENCV_FORCE_PYTHON_LIBS                 | OFF |
 | OPENCV_GENERATE_PKGCONFIG                | OFF |
