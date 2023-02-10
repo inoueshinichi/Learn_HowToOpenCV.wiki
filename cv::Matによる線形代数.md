@@ -1,1 +1,1 @@
-Welcome to the Learn_HowToOpenCV wiki!
+http://opencv.jp/cookbook/opencv_linalg.html
