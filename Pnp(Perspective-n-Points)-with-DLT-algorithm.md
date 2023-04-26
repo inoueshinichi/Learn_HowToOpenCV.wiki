@@ -29,7 +29,7 @@
 | cv::SOLVEPNP_DLS | 非推奨(実装にバグあり). 現在使えない. |
 | cv::SOLVEPNP_UPNP | 非推奨. 実装バグがあり, 不安定な数値解を出力する. 現在使えない. |
 | cv::SOLVEPNP_IPPE | 共面(同一平面)上の3D点を使用した解法 |
-| cv::SOLVEPNP_IPPE_SQUARE | IPPEの正方形マーカ特化版. 4つの共面(z=0)3D点が必要. pt0(-width/2,+width,0)左上, pt1(+width/2,+width/2,0)右上, pt2(+width/2,-width/2,0)右下, pt3(-width/2,-width/2,0)左下 |
+| cv::SOLVEPNP_IPPE_SQUARE | IPPEの正方形マーカ特化版. 4つの共面(z=0)3D点が必要.</br> pt0(-width/2,+width,0)左上</br> pt1(+width/2,+width/2,0)右上</br> pt2(+width/2,-width/2,0)右下</br> pt3(-width/2,-width/2,0)左下</br> |
 
 
 
