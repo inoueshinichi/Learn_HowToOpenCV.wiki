@@ -25,13 +25,12 @@
 | cv::SOLVEPNP_ITERATIVE | LM法による反復最適化. |
 | cv::SOLVEPNP_P3P | 正確な4つの対応点でPnP問題を解く. |
 | cv::SOLVEPNP_AP3P | P3P法の改良? |
-| cv::SOLVEPNP_EPNP | 恐らくSVDでの効率的な解法 |
+| cv::SOLVEPNP_EPNP | 恐らくSVDでの効率的な解法 .|
 | cv::SOLVEPNP_DLS | 非推奨(実装にバグあり). 現在使えない. |
 | cv::SOLVEPNP_UPNP | 非推奨. 実装バグがあり, 不安定な数値解を出力する. 現在使えない. |
-| cv::SOLVEPNP_IPPE | 共面(同一平面)上の3D点を使用した解法 |
+| cv::SOLVEPNP_IPPE | 共面(同一平面)上の3D点を使用した解法. |
 | cv::SOLVEPNP_IPPE_SQUARE | IPPEの正方形マーカ特化版. 4つの共面(z=0)3D点が必要.<br> pt0(-width/2,+width,0)左上<br> pt1(+width/2,+width/2,0)右上<br> pt2(+width/2,-width/2,0)右下<br> pt3(-width/2,-width/2,0)左下<br> |
-
-
+| cv::SOLVEPNP_SQPNP | 3つ以上の対応点が必要. |
 
 
 ### cv::SOLVEPNP_ITERATIVE
@@ -60,3 +59,14 @@
 + 現在使えない
 + 『A. Penate-Sanchez, J.Andrade-Cetto, F.Moreno-Noguer. "Exhaustive Linearization for Robust Camera Pose and Focal Length Estimation"』に基づく手法
 + カメラの内部キャリブレーションパラメータfx,fyも推定できる. ただし, 同じ値となる. その後, カメラ内部キャリブレーションパラメータを更新する.
+
+### cv::SOLVEPNP_IPPE
++ 4つ以上の共面の物体点の対応点
+
+### cv::SOLVEPNP_IPPE_SQUARE
++ cv::SOLVEPNP_IPPEを正方形マーカに特化したアルゴリズム
++ 正方形の共面な各角4点に対応する4つの対応点を準備する.
+
+### cv::SOLVEPNP_SQPNP
++ 『G.Terzakis and M.Lourakis. "A Consistently Fast and Globally Optimal Solution to the Perspective n Point Problem"』に基づく手法
++ 3つ以上の対応点が必要.
